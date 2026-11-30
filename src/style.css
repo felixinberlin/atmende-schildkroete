@@ -1532,3 +1532,23 @@
 
 
 
+
+.legal-note {
+  max-width: 60rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.legal-note a { color: inherit; }
+
+/* Handy: Navigation umbrechen statt seitlich scrollen */
+@media (max-width: 760px) {
+  .header-left,
+  .mode-tabs {
+    flex-wrap: wrap;
+    min-width: 0;
+    max-width: 100%;
+  }
+}

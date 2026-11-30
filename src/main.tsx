@@ -789,6 +789,13 @@ function App() {
 
       {/* Saved Breath Journeys Journal / Gallery */}
       <BreathJournalModal isOpen={isJournalOpen} onClose={() => setIsJournalOpen(false)} />
+
+      <p className="legal-note">
+        Tika dient der Entspannung und nicht medizinischen Zwecken. Wird dir schwindelig oder unwohl,
+        hör auf und atme normal weiter. Bei Atemnot, Brustschmerzen oder im Notfall: 112.{' '}
+        Mit Vorerkrankungen oder in der Schwangerschaft vorher ärztlich nachfragen.{' '}
+        <a href={`${import.meta.env.BASE_URL}THIRD_PARTY_NOTICES.txt`}>Lizenzhinweise</a>
+      </p>
     </div>
   );
 }

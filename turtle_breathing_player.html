@@ -575,7 +575,7 @@
         <select id="techniqueSelect">
           <option value="ocean">🌊 Ozean-Wellenatmung (4s Ein · 1s Halt · 4s Aus · 1s Ruhe)</option>
           <option value="box">🟦 Box Breathing / Vier-Viereck (4 · 4 · 4 · 4)</option>
-          <option value="calm478">🌙 4-7-8 Tiefenentspannung & Vagusnerv (4 · 7 · 8)</option>
+          <option value="calm478">🌙 4-7-8-Rhythmus (4 · 7 · 8)</option>
           <option value="dirga">🐢 Dirga Pranayama 3-Stufen (1.5s + 1.5s + 1.5s)</option>
           <option value="coherence">⏱ Kohärenz-Atmung (5.5s Ein · 5.5s Aus)</option>
           <option value="star">⭐ Sternen-Atmung (3s Ein · 1s Halt · 4s Aus · 1s Ruhe)</option>
@@ -583,8 +583,8 @@
         </select>
 
         <div class="tech-info-card">
-          <strong id="techTitle">Ozean-Wellenatmung (Urge Surfing)</strong>
-          <span id="techDesc">Sanfter Rhythmus wie die Meereswellen am Ufer. Ideal bei innerer Unruhe, Stress und Suchtdruck.</span>
+          <strong id="techTitle">Ozean-Wellenatmung</strong>
+          <span id="techDesc">Sanfter Rhythmus wie die Meereswellen am Ufer.</span>
         </div>
 
         <!-- Custom Sliders -->
@@ -675,7 +675,8 @@
 
   <!-- Engine generated from editor/src/breathing (npm run build:engine in editor/).
        Classic script (UMD global), so this page also works when opened directly via file://. -->
-  <script src="turtle_breathing_engine.js"></script>
+  <p style="max-width:60rem;margin:1.5rem auto;padding:0 1rem;font-size:.8rem;line-height:1.5;text-align:center">Tika dient der Entspannung und nicht medizinischen Zwecken. Wird dir schwindelig oder unwohl, hör auf und atme normal weiter. Mit Vorerkrankungen oder in der Schwangerschaft vorher ärztlich nachfragen. Bei Atemnot, Brustschmerzen oder im Notfall: 112.</p>
+<script src="turtle_breathing_engine.js"></script>
   <script>
   (() => {
     const { createTurtleSession, createFullscreenController, findPattern, fromFourPhase, HumanGuideRenderer, prefersReducedMotion, SOUND_PROFILES } = window.TurtleBreathing;

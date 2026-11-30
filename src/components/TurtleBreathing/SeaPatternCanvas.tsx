@@ -295,7 +295,7 @@ export function SeaPatternCanvas({
               />
             </label>
             <div className="reflection-chips">
-              {['Ruhiger geworden', 'Suchtdruck abgeflacht', 'Kopf frei', 'Geborgen', 'Kraft geschöpft'].map(chip => (
+              {['Ruhiger geworden', 'Welle vorbeigezogen', 'Kopf frei', 'Geborgen', 'Kraft geschöpft'].map(chip => (
                 <button
                   type="button"
                   key={chip}

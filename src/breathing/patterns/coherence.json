@@ -2,9 +2,9 @@
   "$schema": "../../../schema/breathing-pattern.v1.schema.json",
   "schemaVersion": "1",
   "id": "coherence",
-  "name": "Kohärenz-Atmung (5.5s - 5.5s HRV)",
+  "name": "Gleichmäßige Atmung (5,5 s – 5,5 s)",
   "shortName": "Kohärenz (5.5s - 5.5s)",
-  "description": "Etwa 5,5 Atemzüge pro Minute (≈0,1 Hz). Bringt Herzratenvariabilität (HRV) und Atmung in Gleichklang.",
+  "description": "Gleich lange ein- und ausatmen, etwa 5,5 Atemzüge pro Minute.",
   "locale": "de-DE",
   "tags": ["hrv", "calming"],
   "phases": [

@@ -116,16 +116,12 @@ Das menschliche kardiovaskuläre System besitzt eine phasische Eigenresonanz bei
 
 Tikas Atemmuster *Herz-Kohärenz* (`coherence`) arbeitet mit exakt:
 $$f_{\text{resp}} = \frac{1}{5{,}5\,\text{s} + 5{,}5\,\text{s}} = \frac{1}{11\,\text{s}} \approx 0{,}091\,\text{Hz}$$
-Dies synchronisiert die Herzratenvariabilität (RSA) phasengenau mit den Mayer-Wellen des Blutdrucks und maximiert die vagale efferente Stimulation, ohne den Anwender durch willkürliche Valsalva-Atemanhaltephasen zu belasten.
+Dieser Rhythmus kommt ohne Atempausen aus. Seine körperliche Wirkung wurde mit Tika nicht untersucht.
 
 ### 7.2 Hysteretischer Schmitt-Trigger gegen Prellen (*State Fluttering*)
 In der On-Device-Signalverarbeitung wird das Umschalten zwischen Ruhe (`idle`) und aktiver Atemphasenerkennung durch einen Hysterese-Schwellenwert abgesichert:
 $$\text{Schaltgrenze Ein/Aus} = N_t + \Delta_{\text{high}}, \quad \text{Rückfallgrenze Pause} = N_t + \Delta_{\text{low}}$$
 mit $\Delta_{\text{high}} - \Delta_{\text{low}} \ge 6\,\text{dB}$. Der adaptive Rauschboden $N_t$ wird über gleitende Minimum-Statistik berechnet.
 
-### 7.3 MDR Regel 11 / MDCG 2019-11 Konformität
-Zur Wahrung des freien Open-Source-Status operiert Tika strikt als Achtsamkeits- und Entspannungswerkzeug:
-1. **Keine diagnostischen Vitalwert-Bewertungen:** Reines Rendering von Bewegung und Schall.
-2. **Keine therapeutischen Dosierungsalgorithmen:** Der Nutzer wählt selbstbestimmt Rhythmus und Dauer.
-3. **Vollständige Entkopplung von medizinischen Indikationen:** Tika erhebt keine Ansprüche nach Art. 2 Nr. 1 MDR.
-
+### 7.3 Zweckbestimmung (keine rechtliche Prüfung)
+Tika ist für Achtsamkeit und Entspannung gedacht, nicht für medizinische Zwecke. Es bewertet keine Vitalwerte, und Rhythmus und Dauer wählen die Nutzenden selbst. **Ob die EU-Medizinprodukte-Verordnung gilt, wurde nicht fachlich geprüft.**
