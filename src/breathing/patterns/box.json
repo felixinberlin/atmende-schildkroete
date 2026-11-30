@@ -4,7 +4,7 @@
   "id": "box",
   "name": "Box Breathing / Vier-Viereck-Atmung",
   "shortName": "Box (4-4-4-4)",
-  "description": "Vier gleich lange Phasen (4-4-4-4). Verwendet zur akuten Nervenberuhigung und Impulskontrolle.",
+  "description": "Vier gleich lange Phasen (4-4-4-4).",
   "locale": "de-DE",
   "tags": ["focus", "calming"],
   "phases": [

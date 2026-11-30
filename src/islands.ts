@@ -347,7 +347,7 @@ const mondscheinLaguneStory: Graph = {
     storyNode(
       'breathe-478',
       'exercise',
-      '4-7-8 Tiefenentspannung',
+      '4-7-8-Rhythmus',
       'Atme 4 Sekunden durch die Nase ein, halte den Atem 7 Sekunden sanft und lass ihn 8 Sekunden lang langsam ausströmen. Bei Schwindel jederzeit normal weiteratmen.',
       1040,
       30,
@@ -662,7 +662,7 @@ export const defaultArchipelago: Archipelago = {
     {
       id: 'wellen-bucht',
       name: 'Wellen-Bucht',
-      subtitle: 'Urge Surfing · Ozean-Wellenatmung',
+      subtitle: 'Auf der Welle reiten · Ozean-Wellenatmung',
       description:
         'Sanfte Brandung am warmen Sandstrand. Hier lernt Tika, hohe Gefühls- und Druckwellen nicht zu bekämpfen, sondern sicher auf ihnen zu gleiten.',
       patternId: 'ocean',
@@ -705,7 +705,7 @@ export const defaultArchipelago: Archipelago = {
     {
       id: 'mondschein-lagune',
       name: 'Mondschein-Lagune',
-      subtitle: 'Vagusnerv & Ruhe · 4-7-8 Beruhigung',
+      subtitle: 'Abendruhe · 4-7-8-Rhythmus',
       description:
         'Eine stille, geschützte Bucht unter silbernem Mondlicht. Das lange, sanfte Ausatmen hilft Tika, hartnäckige Anspannung am Abend loszulassen.',
       patternId: 'calm478',
@@ -729,7 +729,7 @@ export const defaultArchipelago: Archipelago = {
       story: createIslandStoryTemplate(
         'Herzschlag-Atoll',
         'coherence',
-        'Kohärenz-Atmung (5,5s Ein · 5,5s Aus) für Herz und Ruhe'
+        'Kohärenz-Atmung (5,5s Ein · 5,5s Aus) im gleichmäßigen Takt'
       )
     },
     {

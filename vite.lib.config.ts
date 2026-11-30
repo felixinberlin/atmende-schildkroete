@@ -2,12 +2,14 @@
  * Builds the framework-free breathing engine (src/breathing) as standalone UMD and ESM bundles.
  * Run: npm run build:engine
  */
-import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 
-const BANNER = '// Tika · Atmende Schildkröte Breathing Engine\n// GENERATED from src/breathing by `npm run build:engine` — do not edit by hand.\n';
+const BANNER = '// Tika · Atmende Schildkröte Breathing Engine\n// GENERATED from src/breathing by `npm run build:engine` — do not edit by hand.\n' +
+  // Enthält angepassten MIT-Code von shii · haa: Lizenztext gehört in jede Kopie.
+  `/*!\n${readFileSync(fileURLToPath(new URL('public/THIRD_PARTY_NOTICES.txt', import.meta.url)), 'utf8').trim()}\n*/\n`;
 
 /** Vite's lib mode drops rollup banners; prepend after minification instead. */
 const bannerAndCopy = (): Plugin => ({

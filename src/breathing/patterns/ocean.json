@@ -2,9 +2,9 @@
   "$schema": "../../../schema/breathing-pattern.v1.schema.json",
   "schemaVersion": "1",
   "id": "ocean",
-  "name": "Ozean-Wellenatmung (Urge Surfing)",
+  "name": "Ozean-Wellenatmung",
   "shortName": "Ozean (4-1-4-1)",
-  "description": "Sanfter Rhythmus wie die Meereswellen am Ufer. Ideal bei innerer Unruhe, Stress und Suchtdruck.",
+  "description": "Sanfter Rhythmus wie die Meereswellen am Ufer.",
   "locale": "de-DE",
   "tags": ["calming", "urge-surfing"],
   "phases": [

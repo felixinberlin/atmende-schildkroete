@@ -7,7 +7,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 
-**Tika** ist ein synchronisierter, lebendiger Atembegleiter zur Stressregulation, Angstlinderung, Impulssteuerung (*Urge Surfing* / „Auf der Welle reiten“) und Achtsamkeitsförderung. Das Projekt verbindet physiologisch fundierte Atemübungen mit einer poetischen Meereswelt, generativem Mandala-Vektordesign und moderner Web-Audio-Synthese.
+**Tika** ist ein freundlicher Atembegleiter zum Entspannen und Innehalten. Das Projekt verbindet Atemübungen mit einer poetischen Meereswelt, generativen Mandalas und Klängen aus der Web Audio API.
 
 ---
 
@@ -20,7 +20,7 @@
   - Gleichzeitige Darstellung der menschlichen Atmung: Absenkung der Zwerchfellkuppel, Drehung des Rippenbogens, Dehnung der Bauch- und Brustwand, Hebung der Schlüsselbeine und sichtbare Luftstrom-Partikel.
   - Unterstützt passive elastische Rückstellung oder sanfte abdominale Ausatmung sowie Hände-am-Körper- oder Hebearm-Modi.
 - 🗺️ **Inselkarte & Ozean-Archipel:**
-  - Erkunde eine Meereswelt mit 6 einzigartigen Inseln, die jeweils einer fundierten Atemtechnik und eigenen Meeresüberfahrten zugeordnet sind.
+  - Erkunde eine Meereswelt mit 6 einzigartigen Inseln, die jeweils einer Atemtechnik und eigenen Meeresüberfahrten zugeordnet sind.
 - 🔭 **Zuschauer-Weltreise (Spectator Voyage):**
   - Entspannungsmodus mit Tika beim Durchschwimmen von 5 Meeresbiomen (*Korallenriff, Tiefseequellen, Mangrovenbucht, Seegraswiesen, Offener Ozean*).
   - Liebevoll verfasste deutsche Dialoge und Begegnungen mit Delfinen, Mantarochen, Quallen und Tiefsee-Biolumineszenz.
@@ -193,15 +193,15 @@ soundProfileRegistry.register('forest-stream', {
 
 ## 🧘 Unterstützte Atemtechniken
 
-| ID | Name | Rhythmus (Ein · Halt · Aus · Halt) | Physiologische Wirkung | Meeresmuster |
+| ID | Name | Rhythmus (Ein · Halt · Aus · Halt) | Charakter | Meeresmuster |
 |---|---|---|---|---|
-| `ocean` | **Atmen wie die Wellen** | 4s · 0s · 4s · 0s | Sanfter Basiseinstieg, Rhythmisierung | Gezeiten-Rosette |
-| `box` | **Kompass-Atmung (Box Breathing)** | 4s · 4s · 4s · 4s | Schärft Konzentration, senkt Puls | Kompass-Kristall |
-| `calm478` | **4-7-8 Einschlaf-Atem** | 4s · 7s · 8s · 0s | Tiefe parasympathische Entlastung | Nautilus-Spirale |
-| `dirga` | **3-Stufen-Wellenatmung (Dirga)** | 6s (Bauch/Brust/Schlüsselbein) · 2s · 6s · 0s | Erweitert Vitalkapazität, löst Zwerchfellblockaden | Kelp-Blüte |
-| `coherence` | **Herz-Kohärenz (5.5 / 5.5)** | 5.5s · 0s · 5.5s · 0s | Optimiert Herzratenvariabilität (HRV) | Gleichklang-Acht |
+| `ocean` | **Atmen wie die Wellen** | 4s · 0s · 4s · 0s | Sanfter Einstieg | Gezeiten-Rosette |
+| `box` | **Kompass-Atmung (Box Breathing)** | 4s · 4s · 4s · 4s | Vier gleich lange Phasen | Kompass-Kristall |
+| `calm478` | **4-7-8-Rhythmus** | 4s · 7s · 8s · 0s | Langsam, mit langer Atempause | Nautilus-Spirale |
+| `dirga` | **3-Stufen-Wellenatmung (Dirga)** | 6s (Bauch/Brust/Schlüsselbein) · 2s · 6s · 0s | Drei Stufen: Bauch, Rippen, Brust | Kelp-Blüte |
+| `coherence` | **Gleichmäßige Atmung (5.5 / 5.5)** | 5.5s · 0s · 5.5s · 0s | Gleichmäßig, ohne Atempausen | Gleichklang-Acht |
 | `star` | **Seestern-Atem (Star Breath)** | 3s · 3s · 3s · 3s | Spielerische Taktung für Kinder & Jugendliche | Seestern-Kranz |
-| `custom` | **Individuelle Taktung** | Frei konfigurierbar | Individuelle Anpassung an eigene Lungenkapazität | Dynamisch |
+| `custom` | **Individuelle Taktung** | Frei konfigurierbar | Eigene Zeiten wählen | Dynamisch |
 
 ---
 
@@ -211,32 +211,31 @@ Alle Reisetagebuch-Einträge, erstellten Geschichten und Mikrofon-Signale verble
 
 ---
 
-## ⚖️ Rechtlicher Hinweis & Disclaimer (MDCG 2019-11)
+## ⚖️ Hinweis
 
-*Tika – Die atmende Schildkröte* ist ein interaktives Open-Source-Achtsamkeits-, Pacing- und Entspannungswerkzeug zur Förderung des subjektiven Wohlbefindens.
+*Tika* ist ein freies Werkzeug für Achtsamkeit und Entspannung.
 
-- **Kein Medizinprodukt:** Tika ist **kein** Medizinprodukt im Sinne der europäischen Medizinprodukte-Verordnung (EU-MDR 2017/745, Regel 11) und des Leitfadens MDCG 2019-11.
-- **Keine Diagnostik oder Therapie:** Die Software dient weder der Diagnose, Überwachung, Linderung noch der Heilung oder Behandlung von Erkrankungen (wie z. B. klinischer Panikstörung ICD-10 F41.0, generalisierter Angststörung F41.1 oder Asthma).
-- **Kein Ersatz für medizinische Hilfe:** Die Nutzung ersetzt keinesfalls eine ärztliche, psychotherapeutische oder psychiatrische Behandlung. Bei akuter Atemnot oder Panikattacken ist sofort qualifiziertes Fachpersonal aufzusuchen.
+- **Nicht für medizinische Zwecke gedacht:** Tika ist nicht dafür bestimmt, Krankheiten zu erkennen, zu überwachen, zu lindern oder zu behandeln. Das ist die Zweckbestimmung des Projekts, **keine rechtliche Prüfung** nach der EU-Medizinprodukte-Verordnung.
+- **Wirkung nicht untersucht:** Zu Tika selbst gibt es keine Studien.
+- **Kein Ersatz für Hilfe:** Wird dir schwindelig oder unwohl, hör auf und atme normal weiter. Bei Atemnot, Brustschmerzen oder in einem Notfall wähle **112**. Mit Vorerkrankungen oder in der Schwangerschaft frag vorher ärztlich nach, vor allem bei Übungen mit Atempausen.
 
 ---
 
-## 📚 Wissenschaftliche Quellen & Physiologische Fundierung
+## 📚 Hintergrundliteratur
 
-1. **Herzratenvariabilitäts-Biofeedback (HRVB):**  
-   *Lehrer, P., Kaur, K., Sharma, A., et al. (2020).* Heart rate variability biofeedback: how and why does it work? *Neuroscience & Biobehavioral Reviews / Frontiers in Psychology*, PMID: [32389728](https://pubmed.ncbi.nlm.nih.gov/32389728/). (Große bis mittlere Effektstärken $g \approx 0{,}73 - 0{,}83$ bei Angst & Depression).
-2. **0,1-Hz-Baroreflex-Resonanz (Mayer-Wellen):**  
-   *Vaschillo, E. G., Vaschillo, B., & Lehrer, P. M. (2006).* Characteristics of resonance in heart rate variability stimulated by biofeedback. *Applied Psychophysiology and Biofeedback*, PMID: [16843467](https://pubmed.ncbi.nlm.nih.gov/16843467/).
-3. **Interozeption & Alexithymie bei Neurodivergenz:**  
-   *Garfinkel, S. N., Critchley, H. D., et al. (2015).* Interoceptive dimensions: sensory processing, alexithymia and anxiety in autism spectrum conditions. *Philosophical Transactions of the Royal Society B*, PMID: [25547432](https://pubmed.ncbi.nlm.nih.gov/25547432/).
-4. **Suffocation False Alarm Theory:**  
-   *Klein, D. F. (1993).* False suffocation alarms, spontaneous panics, and related conditions: An integrative hypothesis. *Archives of General Psychiatry*, PMID: [8489323](https://pubmed.ncbi.nlm.nih.gov/8489323/).
-5. **Slow Breathing Systematic Review:**  
-   *Zaccaro, A., et al. (2018).* How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. *Frontiers in Human Neuroscience*, PMC: [PMC6137615](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6137615/).
+Diese Arbeiten behandeln Atmung und Biofeedback allgemein. **Sie haben Tika nicht untersucht und belegen keine Wirkung von Tika.** Die Angaben werden noch geprüft.
+
+- Lehrer et al. (2020), [PMID 32389728](https://pubmed.ncbi.nlm.nih.gov/32389728/)
+- Vaschillo, Vaschillo & Lehrer (2006), [PMID 16843467](https://pubmed.ncbi.nlm.nih.gov/16843467/)
+- Garfinkel et al. (2015), [PMID 25547432](https://pubmed.ncbi.nlm.nih.gov/25547432/)
+- Klein (1993), [PMID 8489323](https://pubmed.ncbi.nlm.nih.gov/8489323/)
+- Zaccaro et al. (2018), [PMC6137615](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6137615/)
 
 ---
 
 ## 📜 Lizenz
 
 Veröffentlicht unter der [MIT-Lizenz](LICENSE).  
-Entwickelt von **Felix Zeller** (Berlin, 2026).
+Entwickelt von **Félix Martínez** (2026).
+
+Die Atemerkennung per Mikrofon beruht auf [`@shiihaa/breath-detection`](https://github.com/shiihaa-app/breath-detection) von **Felix Zeller / shii · haa** (MIT). Der vollständige Lizenztext steht in [`public/THIRD_PARTY_NOTICES.txt`](public/THIRD_PARTY_NOTICES.txt).
